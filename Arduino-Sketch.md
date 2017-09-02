@@ -1,4 +1,4 @@
-/*
+`/*
    A fairly simple project to create a 'USB Volume Control Box' using rotary encoders and an Arduino with the ATmega32U4.
   I used a clone Arduino Pro Micro (Same design as Sparkfun's Pro Micro) but you could also use an Arduino Leonardo or Arduino Micro.
   This project requires the use of rotary encoders, which work in a much different way than a potentiometer. 
@@ -295,3 +295,4 @@ void loop() {
       downSource = true; // Only send command once per press
    }
 }
+`
